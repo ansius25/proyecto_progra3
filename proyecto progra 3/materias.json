@@ -1,0 +1,361 @@
+[
+  {
+    "id": "BA170",
+    "nombre": "Humanidades I",
+    "creditos": 2,
+    "semestre": 1
+  },
+  {
+    "id": "BU101",
+    "nombre": "Deportes I",
+    "creditos": 1,
+    "semestre": 1
+  },
+  {
+    "id": "CB1B3",
+    "nombre": "Matemáticas Fundamentales",
+    "creditos": 3,
+    "semestre": 1
+  },
+  {
+    "id": "IS142",
+    "nombre": "Desarrollo del Pensamiento Lógico",
+    "creditos": 2,
+    "semestre": 1
+  },
+  {
+    "id": "IS193",
+    "nombre": "Introducción a la Informática",
+    "creditos": 3,
+    "semestre": 1
+  },
+
+  {
+    "id": "IS105",
+    "nombre": "Programación I",
+    "creditos": 5,
+    "semestre": 2
+  },
+  {
+    "id": "CB2A3",
+    "nombre": "Cálculo Diferencial",
+    "creditos": 3,
+    "semestre": 2
+  },
+  {
+    "id": "CB234",
+    "nombre": "Física I",
+    "creditos": 4,
+    "semestre": 2
+  },
+  {
+    "id": "CB242",
+    "nombre": "Laboratorio de Física I",
+    "creditos": 2,
+    "semestre": 2
+  },
+  {
+    "id": "BA372",
+    "nombre": "Humanidades II",
+    "creditos": 2,
+    "semestre": 2
+  },
+
+  {
+    "id": "CB223",
+    "nombre": "Álgebra Lineal",
+    "creditos": 3,
+    "semestre": 3
+  },
+  {
+    "id": "CB334",
+    "nombre": "Física II",
+    "creditos": 4,
+    "semestre": 3
+  },
+  {
+    "id": "CB342",
+    "nombre": "Laboratorio de Física II",
+    "creditos": 2,
+    "semestre": 3
+  },
+  {
+    "id": "IS284",
+    "nombre": "Programación II",
+    "creditos": 4,
+    "semestre": 3
+  },
+  {
+    "id": "CB3A4",
+    "nombre": "Cálculo Integral",
+    "creditos": 4,
+    "semestre": 3
+  },
+
+  {
+    "id": "CB4A4",
+    "nombre": "Cálculo Multivariado",
+    "creditos": 4,
+    "semestre": 4
+  },
+  {
+    "id": "IS304",
+    "nombre": "Estructura de Datos",
+    "creditos": 4,
+    "semestre": 4
+  },
+  {
+    "id": "IS474",
+    "nombre": "Fundamentos de Electrónica",
+    "creditos": 3,
+    "semestre": 4
+  },
+  {
+    "id": "IS482",
+    "nombre": "Teoría de Sistemas",
+    "creditos": 2,
+    "semestre": 4
+  },
+  {
+    "id": "IS543",
+    "nombre": "Laboratorio de Electrónica",
+    "creditos": 2,
+    "semestre": 4
+  },
+
+  {
+    "id": "CB4A3",
+    "nombre": "Ecuaciones Diferenciales Ordinarias",
+    "creditos": 3,
+    "semestre": 5
+  },
+  {
+    "id": "IS323",
+    "nombre": "Lógica",
+    "creditos": 3,
+    "semestre": 5
+  },
+  {
+    "id": "IS453",
+    "nombre": "Programación III",
+    "creditos": 3,
+    "semestre": 5
+  },
+  {
+    "id": "IS503",
+    "nombre": "Administración de Empresas",
+    "creditos": 3,
+    "semestre": 5
+  },
+  {
+    "id": "IS634",
+    "nombre": "Electrónica Digital",
+    "creditos": 3,
+    "semestre": 5
+  },
+  {
+    "id": "IS773",
+    "nombre": "Laboratorio de Electrónica Digital",
+    "creditos": 2,
+    "semestre": 5
+  },
+
+  {
+    "id": "CB434",
+    "nombre": "Física III",
+    "creditos": 4,
+    "semestre": 6
+  },
+  {
+    "id": "CB442",
+    "nombre": "Laboratorio de Física III",
+    "creditos": 2,
+    "semestre": 6
+  },
+  {
+    "id": "IS405",
+    "nombre": "Gramáticas y Lenguajes Formales",
+    "creditos": 4,
+    "semestre": 6
+  },
+  {
+    "id": "IS512",
+    "nombre": "Estadística",
+    "creditos": 2,
+    "semestre": 6
+  },
+  {
+    "id": "IS553",
+    "nombre": "Programación IV",
+    "creditos": 3,
+    "semestre": 6
+  },
+
+  {
+    "id": "IS184",
+    "nombre": "Técnicas de la Comunicación",
+    "creditos": 2,
+    "semestre": 7
+  },
+  {
+    "id": "IS614",
+    "nombre": "Arquitectura de Computadores",
+    "creditos": 4,
+    "semestre": 7
+  },
+  {
+    "id": "IS623",
+    "nombre": "Computación Gráfica",
+    "creditos": 3,
+    "semestre": 7
+  },
+  {
+    "id": "IS644",
+    "nombre": "Base de Datos I",
+    "creditos": 4,
+    "semestre": 7
+  },
+  {
+    "id": "IS692",
+    "nombre": "Estadística Especial",
+    "creditos": 2,
+    "semestre": 7
+  },
+
+  {
+    "id": "IS653",
+    "nombre": "Investigación de Operaciones",
+    "creditos": 3,
+    "semestre": 8
+  },
+  {
+    "id": "IS714",
+    "nombre": "Ingeniería de Software I",
+    "creditos": 4,
+    "semestre": 8
+  },
+  {
+    "id": "IS723",
+    "nombre": "Comunicaciones I",
+    "creditos": 3,
+    "semestre": 8
+  },
+  {
+    "id": "IS734",
+    "nombre": "Sistemas Operativos I",
+    "creditos": 4,
+    "semestre": 8
+  },
+
+  {
+    "id": "IS753",
+    "nombre": "Compiladores",
+    "creditos": 3,
+    "semestre": 9
+  },
+  {
+    "id": "IS784",
+    "nombre": "Inteligencia Artificial",
+    "creditos": 3,
+    "semestre": 9
+  },
+  {
+    "id": "IS884",
+    "nombre": "Ingeniería de Software II",
+    "creditos": 4,
+    "semestre": 9
+  },
+  {
+    "id": "IS842",
+    "nombre": "Legislación, Ética y Contratación",
+    "creditos": 2,
+    "semestre": 9
+  },
+  {
+    "id": "IS053",
+    "nombre": "Gerencia de Proyectos",
+    "creditos": 3,
+    "semestre": 9
+  },
+
+  {
+    "id": "IS823",
+    "nombre": "Comunicaciones II",
+    "creditos": 3,
+    "semestre": 10
+  },
+  {
+    "id": "IS845",
+    "nombre": "Computación Blanda",
+    "creditos": 4,
+    "semestre": 10
+  },
+  {
+    "id": "IS873",
+    "nombre": "Laboratorio del Software",
+    "creditos": 3,
+    "semestre": 10
+  },
+  {
+    "id": "IS893",
+    "nombre": "Sistemas Distribuidos",
+    "creditos": 3,
+    "semestre": 10
+  },
+  {
+    "id": "IS953",
+    "nombre": "Administración de Proyectos de Software",
+    "creditos": 3,
+    "semestre": 10
+  },
+
+  {
+    "id": "IS924",
+    "nombre": "Arquitectura Cliente-Servidor",
+    "creditos": 4,
+    "semestre": 11
+  },
+  {
+    "id": "IS962",
+    "nombre": "Proyecto de Grado I",
+    "creditos": 2,
+    "semestre": 11
+  },
+  {
+    "id": "IS023",
+    "nombre": "Auditoría de Sistemas",
+    "creditos": 3,
+    "semestre": 11
+  },
+  {
+    "id": "IS9A0",
+    "nombre": "Electiva A1",
+    "creditos": 6,
+    "semestre": 11
+  },
+
+  {
+    "id": "IS031",
+    "nombre": "Constitución Política",
+    "creditos": 1,
+    "semestre": 12
+  },
+  {
+    "id": "IS066",
+    "nombre": "Proyecto de Grado II",
+    "creditos": 6,
+    "semestre": 12
+  },
+  {
+    "id": "IS023E",
+    "nombre": "Emprendimiento",
+    "creditos": 3,
+    "semestre": 12
+  },
+  {
+    "id": "IS0A0",
+    "nombre": "Electiva A2",
+    "creditos": 6,
+    "semestre": 12
+  }
+]
